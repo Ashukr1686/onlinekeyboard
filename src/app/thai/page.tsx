@@ -1,5 +1,11 @@
+import type { Metadata } from 'next';
 import { VirtualKeyboard } from "@/components/VirtualKeyboard";
 import { THAI_KEY_LAYOUT } from "@/lib/constants";
+
+export const metadata: Metadata = {
+  title: 'Thai Virtual Keyboard (Kedmanee Layout)',
+  description: 'Practice typing in Thai with our online virtual keyboard using the Kedmanee layout. สวัสดี! Perfect for learners and anyone needing to type Thai characters.',
+};
 
 export default function ThaiKeyboardPage() {
   return (

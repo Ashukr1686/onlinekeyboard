@@ -6,8 +6,11 @@ import { Toaster } from '@/components/ui/toaster';
 import { cn } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'Ultimate Keyboard',
-  description: 'Virtual keyboards for Spanish and Thai with a neobrutalist design.',
+  title: {
+    template: '%s | Ultimate Keyboard',
+    default: 'Ultimate Keyboard - Virtual Keyboards for Spanish and Thai',
+  },
+  description: 'Easy-to-use online virtual keyboards for Spanish and Thai languages. Practice your typing with our neobrutalist-designed keyboards. No installation required.',
 };
 
 export default function RootLayout({
