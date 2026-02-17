@@ -7,9 +7,9 @@ export const SPANISH_KEY_LAYOUT = [
 ];
 
 export const THAI_KEY_LAYOUT = [
-    ['ๅ', '/', '-', 'ภ', 'ถ', 'ุ', 'ึ', 'ค', 'ต', 'จ', 'ข', 'ช'],
-    ['ๆ', 'ไ', 'ำ', 'พ', 'ะ', 'ั', 'ี', 'ร', 'น', 'ย', 'บ', 'ล'],
-    ['ฟ', 'ห', 'ก', 'ด', 'เ', '้', '่', 'า', 'ส', 'ว', 'ง'],
-    ['ผ', 'ป', 'แ', 'อ', 'ิ', 'ื', 'ท', 'ม', 'ใ', 'ฝ'],
+    ['ๅ', '/', '-', {char: 'ภ', reading: 'p'}, {char: 'ถ', reading: 'th'}, {char: 'ุ', reading: 'u'}, {char: 'ึ', reading: 'ue'}, {char: 'ค', reading: 'kh'}, {char: 'ต', reading: 't'}, {char: 'จ', reading: 'ch'}, {char: 'ข', reading: 'kh'}, {char: 'ช', reading: 'ch'}],
+    ['ๆ', 'ไ', 'ำ', {char: 'พ', reading: 'ph'}, {char: 'ะ', reading: 'a'}, {char: 'ั', reading: 'a'}, {char: 'ี', reading: 'i'}, {char: 'ร', reading: 'r'}, {char: 'น', reading: 'n'}, {char: 'ย', reading: 'y'}, {char: 'บ', reading: 'b'}, {char: 'ล', reading: 'l'}],
+    [{char: 'ฟ', reading: 'f'}, {char: 'ห', reading: 'h'}, {char: 'ก', reading: 'k'}, {char: 'ด', reading: 'd'}, {char: 'เ', reading: 'e'}, '้', '่', 'า', {char: 'ส', reading: 's'}, {char: 'ว', reading: 'w'}, {char: 'ง', reading: 'ng'}],
+    [{char: 'ผ', reading: 'ph'}, {char: 'ป', reading: 'p'}, {char: 'แ', reading: 'ae'}, {char: 'อ', reading: 'o'}, {char: 'ิ', reading: 'i'}, {char: 'ื', reading: 'ue'}, {char: 'ท', reading: 't'}, {char: 'ม', reading: 'm'}, 'ใ', 'ฝ'],
     [' '],
 ];
