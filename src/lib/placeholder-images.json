@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "thai-market",
+      "description": "A vibrant, colorful Thai market scene.",
+      "imageUrl": "https://images.unsplash.com/photo-1692640480932-7d33837179de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxUaGFpbGFuZCUyMG1hcmtldHxlbnwwfHx8fDE3NzE0OTI1ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Thailand market"
+    },
+    {
+      "id": "typing-hands",
+      "description": "Hands typing on a keyboard.",
+      "imageUrl": "https://images.unsplash.com/photo-1647154937102-f2d89755a2f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0eXBpbmclMjBoYW5kc3xlbnwwfHx8fDE3NzE0OTI1ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "typing hands"
+    },
+    {
+      "id": "language-learning-desk",
+      "description": "A desk with books and notes for learning a new language.",
+      "imageUrl": "https://images.unsplash.com/photo-1558443957-d056622df610?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsYW5ndWFnZSUyMGxlYXJuaW5nfGVufDB8fHx8MTc3MTQ5MjU4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "language learning"
+    }
+  ]
 }
