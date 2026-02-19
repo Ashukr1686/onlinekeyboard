@@ -5,7 +5,6 @@ import { SPANISH_KEY_LAYOUT } from "@/lib/constants";
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import {
-  BookText,
   Briefcase,
   CheckCircle2,
   ClipboardCopy,
@@ -14,9 +13,7 @@ import {
   Lightbulb,
   MousePointerClick,
   Plane,
-  Sparkles,
   Users,
-  Zap,
 } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
