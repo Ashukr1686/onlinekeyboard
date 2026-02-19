@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: '%s | Ultimate Keyboard',
     default: 'Online keyboard collection | Type in different languages',
   },
-  description: 'Easy-to-use online virtual keyboards for Spanish and Thai languages. Practice your typing with our neobrutalist-designed keyboards. No installation required.',
+  description: 'The Ultimate Keyboard collection. Easy-to-use online virtual keyboards for various languages.',
 };
 
 export default function RootLayout({
