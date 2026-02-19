@@ -8,7 +8,7 @@ import { cn } from '@/lib/utils';
 export const metadata: Metadata = {
   title: {
     template: '%s | Ultimate Keyboard',
-    default: 'Ultimate Keyboard - Virtual Keyboards for Spanish and Thai',
+    default: 'Online keyboard collection | Type in different languages',
   },
   description: 'Easy-to-use online virtual keyboards for Spanish and Thai languages. Practice your typing with our neobrutalist-designed keyboards. No installation required.',
 };
