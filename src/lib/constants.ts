@@ -1,8 +1,9 @@
+
 export const SPANISH_KEY_LAYOUT = [
   ['q', 'w', 'e', 'r', 't', 'y', 'u', 'i', 'o', 'p'],
-  ['a', 's', 'd', 'f', 'g', 'h', 'j', 'k', 'l', 'ñ'],
+  ['a', 's', 'd', 'f', 'g', 'h', 'j', 'k', 'l', { char: 'ñ', reading: 'enye' }],
   ['z', 'x', 'c', 'v', 'b', 'n', 'm'],
-  ['á', 'é', 'í', 'ó', 'ú', 'ü'],
+  ['á', 'é', 'í', 'ó', 'ú', { char: 'ü', reading: 'u sound' }],
   [' '],
 ];
 
