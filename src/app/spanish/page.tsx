@@ -1,10 +1,12 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
+import Link from 'next/link';
 import { VirtualKeyboard } from "@/components/VirtualKeyboard";
 import { SPANISH_KEY_LAYOUT } from "@/lib/constants";
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import {
+  ArrowLeft,
   Briefcase,
   CheckCircle2,
   ClipboardCopy,
@@ -111,142 +113,150 @@ const faqs = [
 ];
 
 export default function SpanishKeyboardPage() {
-  const spanishArchitectureImage = PlaceHolderImages.find(img => img.id === 'spanish-architecture');
+  const spanishArchitectureImage = PlaceHolderImages.find(img => img.id === 'spanish-architecture-2');
   const spanishCafeImage = PlaceHolderImages.find(img => img.id === 'spanish-cafe');
 
   return (
-    <div className="flex flex-col items-center py-8">
-      <h1 className="text-4xl md:text-6xl font-bold font-headline mb-2">Spanish Keyboard</h1>
-      <p className="text-lg md:text-xl text-muted-foreground mb-8">Type Spanish Instantly, No Installation Needed</p>
-      <VirtualKeyboard layout={SPANISH_KEY_LAYOUT} textAreaId="spanish-textarea" />
+    <div className="flex flex-col py-8">
+        <div className="w-full max-w-5xl mx-auto mb-8 px-4">
+            <Link href="/" className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors group">
+                <ArrowLeft className="w-5 h-5 transition-transform group-hover:-translate-x-1" />
+                <span>Back to Home</span>
+            </Link>
+        </div>
+      <div className="flex flex-col items-center">
+        <h1 className="text-4xl md:text-6xl font-bold font-headline mb-2 text-center px-4">Spanish Keyboard</h1>
+        <p className="text-lg md:text-xl text-muted-foreground mb-8 text-center px-4">Type Spanish Instantly, No Installation Needed</p>
+        <VirtualKeyboard layout={SPANISH_KEY_LAYOUT} textAreaId="spanish-textarea" />
 
-      <div className="w-full max-w-6xl mx-auto mt-16 md:mt-24 space-y-16 md:space-y-24">
-        
-        <section className="text-center max-w-3xl mx-auto">
-          <p className="text-xl md:text-2xl leading-relaxed text-muted-foreground">
-            Our free Spanish keyboard lets you type all Spanish characters directly in your browser — no installation, no setup, no hassle. Just type, copy, and paste.
-          </p>
-        </section>
+        <div className="w-full max-w-6xl mx-auto mt-16 md:mt-24 space-y-16 md:space-y-24 px-4">
+          
+          <section className="text-center max-w-3xl mx-auto">
+            <p className="text-xl md:text-2xl leading-relaxed text-muted-foreground">
+              Our free Spanish keyboard lets you type all Spanish characters directly in your browser — no installation, no setup, no hassle. Just type, copy, and paste.
+            </p>
+          </section>
 
-        <section className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
-            <div className="space-y-4">
-                <SectionTitle>What Is It?</SectionTitle>
-                <p className="text-lg text-muted-foreground">A browser-based tool that puts the full Spanish character set on your screen. Click any character, watch it appear in the text box, then copy it anywhere — emails, documents, social media, or messaging apps. Works on every device, completely free.</p>
+          <section className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+              <div className="space-y-4">
+                  <SectionTitle>What Is It?</SectionTitle>
+                  <p className="text-lg text-muted-foreground">A browser-based tool that puts the full Spanish character set on your screen. Click any character, watch it appear in the text box, then copy it anywhere — emails, documents, social media, or messaging apps. Works on every device, completely free.</p>
+              </div>
+              {spanishArchitectureImage && (
+                  <div className="border-4 border-foreground rounded-lg shadow-[8px_8px_0px_hsl(var(--primary))]">
+                      <Image
+                          src={spanishArchitectureImage.imageUrl}
+                          alt={spanishArchitectureImage.description}
+                          width={800}
+                          height={600}
+                          className="rounded-md w-full h-auto"
+                          data-ai-hint={spanishArchitectureImage.imageHint}
+                      />
+                  </div>
+              )}
+          </section>
+
+          <section className="space-y-8">
+            <SectionTitle>How to Use It</SectionTitle>
+            <div className="grid md:grid-cols-3 gap-8 text-center">
+              <Card className="p-6 border-2 border-foreground bg-card shadow-[4px_4px_0px_hsl(var(--foreground))]">
+                <MousePointerClick className="w-12 h-12 mx-auto mb-4 text-accent"/>
+                <h3 className="text-2xl font-bold font-headline mb-2">1. Click & Type</h3>
+                <p className="text-muted-foreground">Click a character on the on-screen keyboard, or use your physical keyboard for regular letters.</p>
+              </Card>
+              <Card className="p-6 border-2 border-foreground bg-card shadow-[4px_4px_0px_hsl(var(--foreground))]">
+                <ClipboardCopy className="w-12 h-12 mx-auto mb-4 text-accent"/>
+                <h3 className="text-2xl font-bold font-headline mb-2">2. Copy Text</h3>
+                <p className="text-muted-foreground">After typing, click the copy button to copy your Spanish text to your clipboard.</p>
+              </Card>
+              <Card className="p-6 border-2 border-foreground bg-card shadow-[4px_4px_0px_hsl(var(--foreground))]">
+                <CheckCircle2 className="w-12 h-12 mx-auto mb-4 text-accent"/>
+                <h3 className="text-2xl font-bold font-headline mb-2">3. Paste Anywhere</h3>
+                <p className="text-muted-foreground">Your text is ready to be pasted anywhere. No learning curve, no confusion.</p>
+              </Card>
             </div>
-            {spanishArchitectureImage && (
-                <div className="border-4 border-foreground rounded-lg shadow-[8px_8px_0px_hsl(var(--primary))]">
-                    <Image
-                        src={spanishArchitectureImage.imageUrl}
-                        alt={spanishArchitectureImage.description}
-                        width={800}
-                        height={600}
-                        className="rounded-md w-full h-auto"
-                        data-ai-hint={spanishArchitectureImage.imageHint}
-                    />
-                </div>
-            )}
-        </section>
+          </section>
 
-        <section className="space-y-8">
-          <SectionTitle>How to Use It</SectionTitle>
-          <div className="grid md:grid-cols-3 gap-8 text-center">
-            <Card className="p-6 border-2 border-foreground bg-card shadow-[4px_4px_0px_hsl(var(--foreground))]">
-              <MousePointerClick className="w-12 h-12 mx-auto mb-4 text-accent"/>
-              <h3 className="text-2xl font-bold font-headline mb-2">1. Click & Type</h3>
-              <p className="text-muted-foreground">Click a character on the on-screen keyboard, or use your physical keyboard for regular letters.</p>
-            </Card>
-            <Card className="p-6 border-2 border-foreground bg-card shadow-[4px_4px_0px_hsl(var(--foreground))]">
-              <ClipboardCopy className="w-12 h-12 mx-auto mb-4 text-accent"/>
-              <h3 className="text-2xl font-bold font-headline mb-2">2. Copy Text</h3>
-              <p className="text-muted-foreground">After typing, click the copy button to copy your Spanish text to your clipboard.</p>
-            </Card>
-            <Card className="p-6 border-2 border-foreground bg-card shadow-[4px_4px_0px_hsl(var(--foreground))]">
-              <CheckCircle2 className="w-12 h-12 mx-auto mb-4 text-accent"/>
-              <h3 className="text-2xl font-bold font-headline mb-2">3. Paste Anywhere</h3>
-              <p className="text-muted-foreground">Your text is ready to be pasted anywhere. No learning curve, no confusion.</p>
-            </Card>
-          </div>
-        </section>
+          <section className="space-y-8 max-w-4xl mx-auto">
+              <SectionTitle>What Characters Are Included?</SectionTitle>
+              <Card className="border-2 border-foreground bg-primary/10 p-6 mt-8">
+                  <CardContent className="p-0 space-y-4">
+                      <p className="text-muted-foreground">Everything Spanish that's missing from a standard English keyboard:</p>
+                      <ul className="list-disc list-inside space-y-2 text-foreground/90">
+                          {includedCharacters.map(char => <li key={char}>{char}</li>)}
+                      </ul>
+                  </CardContent>
+              </Card>
+          </section>
+          
+          <section className="space-y-12">
+              <SectionTitle>Who Is This Tool For?</SectionTitle>
+              {spanishCafeImage && (
+                  <div className="border-4 border-foreground rounded-lg shadow-[8px_8px_0px_hsl(var(--accent))] my-12">
+                      <Image
+                          src={spanishCafeImage.imageUrl}
+                          alt={spanishCafeImage.description}
+                          width={800}
+                          height={500}
+                          className="rounded-md w-full h-auto"
+                          data-ai-hint={spanishCafeImage.imageHint}
+                      />
+                  </div>
+              )}
+              <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                  {userTypes.map(user => (
+                    <FeatureCard key={user.title} {...user} />
+                  ))}
+              </div>
+          </section>
 
-        <section className="space-y-8 max-w-4xl mx-auto">
-            <SectionTitle>What Characters Are Included?</SectionTitle>
-            <Card className="border-2 border-foreground bg-primary/10 p-6 mt-8">
-                <CardContent className="p-0 space-y-4">
-                    <p className="text-muted-foreground">Everything Spanish that's missing from a standard English keyboard:</p>
-                    <ul className="list-disc list-inside space-y-2 text-foreground/90">
-                        {includedCharacters.map(char => <li key={char}>{char}</li>)}
-                    </ul>
-                </CardContent>
-            </Card>
-        </section>
-        
-        <section className="space-y-12">
-            <SectionTitle>Who Is This Tool For?</SectionTitle>
-             {spanishCafeImage && (
-                <div className="border-4 border-foreground rounded-lg shadow-[8px_8px_0px_hsl(var(--accent))] my-12">
-                    <Image
-                        src={spanishCafeImage.imageUrl}
-                        alt={spanishCafeImage.description}
-                        width={800}
-                        height={500}
-                        className="rounded-md w-full h-auto"
-                        data-ai-hint={spanishCafeImage.imageHint}
-                    />
-                </div>
-            )}
-            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                {userTypes.map(user => (
-                  <FeatureCard key={user.title} {...user} />
+          <section className="text-center max-w-3xl mx-auto">
+            <SectionTitle>Why Not Just Change System Settings?</SectionTitle>
+            <p className="text-xl md:text-2xl leading-relaxed text-muted-foreground mt-8">
+              Because it's overkill for most people. Switching OS keyboard layouts moves punctuation around and causes more confusion than it solves. If you write in Spanish occasionally, this tool is faster, simpler, and requires zero configuration.
+            </p>
+          </section>
+          
+          <section className="space-y-8 max-w-4xl mx-auto">
+              <SectionTitle>Quick Typing Tips</SectionTitle>
+              <div className="space-y-4">
+                {typingTips.map((tip, index) => (
+                  <div key={index} className="flex items-start gap-4 p-4 border-2 border-foreground rounded-lg bg-card">
+                    <Lightbulb className="w-8 h-8 text-primary flex-shrink-0 mt-1" />
+                    <p className="text-lg text-muted-foreground">{tip}</p>
+                  </div>
                 ))}
-            </div>
-        </section>
+              </div>
+          </section>
+          
+          <section className="space-y-8 max-w-4xl mx-auto">
+              <SectionTitle>Frequently Asked Questions</SectionTitle>
+              <Accordion type="single" collapsible className="w-full border-2 border-foreground rounded-lg bg-card shadow-[4px_4px_0px_hsl(var(--foreground))]">
+                  {faqs.map((faq, index) => (
+                      <AccordionItem value={`item-${index}`} key={index} className={index === faqs.length - 1 ? "border-b-0" : ""}>
+                          <AccordionTrigger className="text-left text-xl font-headline font-bold p-6 hover:no-underline">
+                              <HelpCircle className="w-6 h-6 mr-4 text-accent flex-shrink-0" /> {faq.q}
+                          </AccordionTrigger>
+                          <AccordionContent className="text-lg px-6 pb-6 text-muted-foreground">
+                              {faq.a}
+                          </AccordionContent>
+                      </AccordionItem>
+                  ))}
+              </Accordion>
+          </section>
+          
+          <section>
+              <Card className="bg-accent/20 border-4 border-foreground shadow-[8px_8px_0px_hsl(var(--foreground))]">
+                  <CardHeader>
+                      <CardTitle className="text-3xl font-headline">Type smarter. Copy faster.</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                      <p className="text-lg text-foreground/90">Write Spanish correctly — every time.</p>
+                  </CardContent>
+              </Card>
+          </section>
 
-        <section className="text-center max-w-3xl mx-auto">
-          <SectionTitle>Why Not Just Change System Settings?</SectionTitle>
-          <p className="text-xl md:text-2xl leading-relaxed text-muted-foreground mt-8">
-            Because it's overkill for most people. Switching OS keyboard layouts moves punctuation around and causes more confusion than it solves. If you write in Spanish occasionally, this tool is faster, simpler, and requires zero configuration.
-          </p>
-        </section>
-        
-        <section className="space-y-8 max-w-4xl mx-auto">
-            <SectionTitle>Quick Typing Tips</SectionTitle>
-            <div className="space-y-4">
-              {typingTips.map((tip, index) => (
-                <div key={index} className="flex items-start gap-4 p-4 border-2 border-foreground rounded-lg bg-card">
-                  <Lightbulb className="w-8 h-8 text-primary flex-shrink-0 mt-1" />
-                  <p className="text-lg text-muted-foreground">{tip}</p>
-                </div>
-              ))}
-            </div>
-        </section>
-        
-        <section className="space-y-8 max-w-4xl mx-auto">
-            <SectionTitle>Frequently Asked Questions</SectionTitle>
-            <Accordion type="single" collapsible className="w-full border-2 border-foreground rounded-lg bg-card shadow-[4px_4px_0px_hsl(var(--foreground))]">
-                {faqs.map((faq, index) => (
-                    <AccordionItem value={`item-${index}`} key={index} className={index === faqs.length - 1 ? "border-b-0" : ""}>
-                        <AccordionTrigger className="text-left text-xl font-headline font-bold p-6 hover:no-underline">
-                            <HelpCircle className="w-6 h-6 mr-4 text-accent flex-shrink-0" /> {faq.q}
-                        </AccordionTrigger>
-                        <AccordionContent className="text-lg px-6 pb-6 text-muted-foreground">
-                            {faq.a}
-                        </AccordionContent>
-                    </AccordionItem>
-                ))}
-            </Accordion>
-        </section>
-        
-        <section>
-            <Card className="bg-accent/20 border-4 border-foreground shadow-[8px_8px_0px_hsl(var(--foreground))]">
-                <CardHeader>
-                    <CardTitle className="text-3xl font-headline">Type smarter. Copy faster.</CardTitle>
-                </CardHeader>
-                <CardContent>
-                    <p className="text-lg text-foreground/90">Write Spanish correctly — every time.</p>
-                </CardContent>
-            </Card>
-        </section>
-
+        </div>
       </div>
     </div>
   );
