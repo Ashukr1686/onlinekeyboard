@@ -29,8 +29,8 @@ import {
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export const metadata: Metadata = {
-  title: 'Thai Virtual Keyboard (Kedmanee Layout)',
-  description: 'Practice typing in Thai with our online virtual keyboard using the Kedmanee layout. สวัสดี! Perfect for learners and anyone needing to type Thai characters.',
+  title: 'Thai Keyboard (Kedmanee Layout)',
+  description: 'Practice typing in Thai with our online keyboard using the Kedmanee layout. สวัสดี! Perfect for learners and anyone needing to type Thai characters.',
 };
 
 const SectionTitle = ({ children }: { children: React.ReactNode }) => (
@@ -170,14 +170,14 @@ export default function ThaiKeyboardPage() {
         
         <section className="text-center max-w-3xl mx-auto">
           <p className="text-xl md:text-2xl leading-relaxed text-muted-foreground">
-            Whether you're a language learner practicing your first sentences, a traveler trying to message a local contact, or a professional working with Thai-language content, one problem always gets in the way: your keyboard doesn't have Thai characters. Our free Thai virtual keyboard solves that instantly — no downloads, no settings to change, no technical knowledge required. Just open the page, start typing, and copy your Thai text wherever you need it.
+            Whether you're a language learner practicing your first sentences, a traveler trying to message a local contact, or a professional working with Thai-language content, one problem always gets in the way: your keyboard doesn't have Thai characters. Our free Thai keyboard solves that instantly — no downloads, no settings to change, no technical knowledge required. Just open the page, start typing, and copy your Thai text wherever you need it.
           </p>
         </section>
 
         <section className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
             <div className="space-y-4">
-                <SectionTitle>What Is a Thai Virtual Keyboard?</SectionTitle>
-                <p className="text-lg text-muted-foreground">A Thai virtual keyboard is an on-screen tool that lets you type Thai characters directly in your browser — on any device, anywhere in the world. Instead of installing a Thai language pack on your operating system or buying a specialized keyboard, you simply click or tap the characters you need.</p>
+                <SectionTitle>What Is a Thai Keyboard?</SectionTitle>
+                <p className="text-lg text-muted-foreground">A Thai keyboard is an on-screen tool that lets you type Thai characters directly in your browser — on any device, anywhere in the world. Instead of installing a Thai language pack on your operating system or buying a specialized keyboard, you simply click or tap the characters you need.</p>
                 <p className="text-lg text-muted-foreground">Our tool supports the full Thai character set: consonants, vowels, tone marks, and punctuation — exactly as they appear on a standard Thai Kedmanee keyboard layout.</p>
             </div>
             {thaiMarketImage && (
@@ -299,7 +299,7 @@ export default function ThaiKeyboardPage() {
                     <CardTitle className="text-3xl font-headline">Conclusion</CardTitle>
                 </CardHeader>
                 <CardContent>
-                    <p className="text-lg text-foreground/90">Typing in Thai doesn't have to be complicated. Whether you need to write a single word or a full paragraph, our Thai virtual keyboard gives you instant access to the complete Thai character set — right in your browser, on any device, for free. No installation, no configuration, no hassle. Just open the page, type, and copy. Try it now and see how easy Thai typing can be.</p>
+                    <p className="text-lg text-foreground/90">Typing in Thai doesn't have to be complicated. Whether you need to write a single word or a full paragraph, our Thai keyboard gives you instant access to the complete Thai character set — right in your browser, on any device, for free. No installation, no configuration, no hassle. Just open the page, type, and copy. Try it now and see how easy Thai typing can be.</p>
                 </CardContent>
             </Card>
         </section>

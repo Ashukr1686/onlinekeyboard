@@ -18,8 +18,8 @@ import {
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export const metadata: Metadata = {
-  title: 'Spanish Virtual Keyboard',
-  description: 'Type in Spanish with our online virtual keyboard. Includes all special characters like ñ, á, é, í, ó, ú, ü, ¿, and ¡. Easy to use and perfect for practice or when you don\'t have a Spanish keyboard layout.',
+  title: 'Spanish Keyboard',
+  description: 'Type in Spanish with our online keyboard. Includes all special characters like ñ, á, é, í, ó, ú, ü, ¿, and ¡. Easy to use and perfect for practice or when you don\'t have a Spanish keyboard layout.',
 };
 
 const SectionTitle = ({ children }: { children: React.ReactNode }) => (
@@ -124,7 +124,7 @@ export default function SpanishKeyboardPage() {
         
         <section className="text-center max-w-3xl mx-auto">
           <p className="text-xl md:text-2xl leading-relaxed text-muted-foreground">
-            Our free Spanish virtual keyboard lets you type all Spanish characters directly in your browser — no installation, no setup, no hassle. Just type, copy, and paste.
+            Our free Spanish keyboard lets you type all Spanish characters directly in your browser — no installation, no setup, no hassle. Just type, copy, and paste.
           </p>
         </section>
 
