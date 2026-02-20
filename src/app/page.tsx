@@ -11,8 +11,7 @@ export default function Home() {
   return (
     <div className="flex flex-col items-center justify-center min-h-full py-12">
       <div className="text-center mb-12">
-        <h1 className="text-5xl md:text-7xl font-bold font-headline">Welcome to the</h1>
-        <h2 className="text-6xl md:text-8xl font-bold font-headline text-primary">Ultimate Keyboard</h2>
+        <h1 className="text-5xl md:text-7xl font-bold font-headline">Welcome to the Online Keyboards</h1>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-4xl">
