@@ -7,7 +7,6 @@ import { cn } from '@/lib/utils';
 
 export const metadata: Metadata = {
   title: {
-    template: '%s | Type Instantly',
     default: 'Online keyboard collection | Type in different languages',
   },
   description: 'The Ultimate Keyboard collection. Easy-to-use online virtual keyboards for various languages.',

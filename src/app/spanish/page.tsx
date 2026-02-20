@@ -18,7 +18,7 @@ import {
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export const metadata: Metadata = {
-  title: 'Spanish Keyboard',
+  title: 'Type Spanish Instantly',
   description: 'Type in Spanish with our online keyboard. Includes all special characters like ñ, á, é, í, ó, ú, ü, ¿, and ¡. Easy to use and perfect for practice or when you don\'t have a Spanish keyboard layout.',
 };
 

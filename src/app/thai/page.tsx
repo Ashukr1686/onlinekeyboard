@@ -29,7 +29,7 @@ import {
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export const metadata: Metadata = {
-  title: 'Thai Keyboard (Kedmanee Layout)',
+  title: 'Type Thai Instantly',
   description: 'Practice typing in Thai with our online keyboard using the Kedmanee layout. สวัสดี! Perfect for learners and anyone needing to type Thai characters.',
 };
 
