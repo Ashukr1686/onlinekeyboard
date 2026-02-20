@@ -10,6 +10,9 @@ export const metadata: Metadata = {
     default: 'Online keyboard collection | Type in different languages',
   },
   description: 'The Ultimate Keyboard collection. Easy-to-use online virtual keyboards for various languages.',
+  icons: {
+    icon: '/keyboard.png',
+  },
 };
 
 export default function RootLayout({
