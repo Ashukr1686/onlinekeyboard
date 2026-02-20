@@ -7,6 +7,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import {
   ArrowLeft,
+  ArrowUp,
   Briefcase,
   CheckCircle2,
   ClipboardCopy,
@@ -18,6 +19,7 @@ import {
   Users,
 } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { Button } from '@/components/ui/button';
 
 export const metadata: Metadata = {
   title: 'Spanish Keyboard | Type Spanish Instantly',
@@ -113,7 +115,7 @@ const faqs = [
 ];
 
 export default function SpanishKeyboardPage() {
-  const spanishArchitectureImage = PlaceHolderImages.find(img => img.id === 'spanish-architecture-2');
+  const spanishArchitectureImage = PlaceHolderImages.find(img => img.id === 'spanish-architecture');
   const spanishCafeImage = PlaceHolderImages.find(img => img.id === 'spanish-cafe');
 
   return (
@@ -124,7 +126,7 @@ export default function SpanishKeyboardPage() {
                 <span>Back to Home</span>
             </Link>
         </div>
-      <div className="flex flex-col items-center">
+      <div id="keyboard-area" className="flex flex-col items-center">
         <h1 className="text-4xl md:text-6xl font-bold font-headline mb-2 text-center px-4">Spanish Keyboard</h1>
         <p className="text-lg md:text-xl text-muted-foreground mb-8 text-center px-4">Type Spanish Instantly, No Installation Needed</p>
         <VirtualKeyboard layout={SPANISH_KEY_LAYOUT} textAreaId="spanish-textarea" />
@@ -252,6 +254,12 @@ export default function SpanishKeyboardPage() {
                   </CardHeader>
                   <CardContent>
                       <p className="text-lg text-foreground/90">Write Spanish correctly — every time.</p>
+                      <Button asChild className="mt-6">
+                        <a href="#keyboard-area">
+                          <ArrowUp className="w-5 h-5 mr-2" />
+                          Scroll to Keyboard
+                        </a>
+                      </Button>
                   </CardContent>
               </Card>
           </section>

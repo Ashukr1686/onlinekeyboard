@@ -7,6 +7,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import {
   ArrowLeft,
+  ArrowUp,
   BookText,
   Briefcase,
   CheckCircle2,
@@ -29,6 +30,7 @@ import {
   Zap,
 } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { Button } from '@/components/ui/button';
 
 export const metadata: Metadata = {
   title: 'Thai Keyboard | Type Thai Instantly',
@@ -170,7 +172,7 @@ export default function ThaiKeyboardPage() {
               <span>Back to Home</span>
           </Link>
       </div>
-      <div className="flex flex-col items-center">
+      <div id="keyboard-area" className="flex flex-col items-center">
         <h1 className="text-4xl md:text-6xl font-bold font-headline mb-2 text-center px-4">Thai Keyboard</h1>
         <p className="text-lg md:text-xl text-muted-foreground mb-8 text-center px-4">Type Thai Instantly, No Installation Needed</p>
         <VirtualKeyboard layout={THAI_KEY_LAYOUT} textAreaId="thai-textarea" />
@@ -309,6 +311,12 @@ export default function ThaiKeyboardPage() {
                   </CardHeader>
                   <CardContent>
                       <p className="text-lg text-foreground/90">Typing in Thai doesn't have to be complicated. Whether you need to write a single word or a full paragraph, our Thai keyboard gives you instant access to the complete Thai character set — right in your browser, on any device, for free. No installation, no configuration, no hassle. Just open the page, type, and copy. Try it now and see how easy Thai typing can be.</p>
+                      <Button asChild className="mt-6">
+                        <a href="#keyboard-area">
+                          <ArrowUp className="w-5 h-5 mr-2" />
+                          Scroll to Keyboard
+                        </a>
+                      </Button>
                   </CardContent>
               </Card>
           </section>
