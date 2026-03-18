@@ -2,10 +2,10 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Card, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
-import { ArrowRight, Keyboard, Languages, Sparkles, Mic2, BookOpen } from 'lucide-react';
+import { ArrowRight, Keyboard, Languages, Sparkles, Mic2, BookOpen, PenTool } from 'lucide-react';
 
 export const metadata: Metadata = {
-  description: 'Easy-to-use online virtual keyboards for Spanish, Thai, Tamil, IPA, and universal Diacritics. Practice your typing with our neobrutalist-designed keyboards. No installation required.',
+  description: 'Easy-to-use online virtual keyboards for Spanish, Thai, Tamil, Pashto, IPA, and universal Diacritics. Practice your typing with our neobrutalist-designed keyboards. No installation required.',
 };
 
 export default function Home() {
@@ -59,6 +59,21 @@ export default function Home() {
               </CardTitle>
               <CardDescription className="text-lg text-foreground/80 pt-2">
                 Type in the ancient and beautiful Tamil script. வணக்கம்!
+              </CardDescription>
+            </CardHeader>
+          </Card>
+        </Link>
+
+        <Link href="/pashto" className="group">
+          <Card className="h-full border-4 border-foreground bg-green-100 dark:bg-green-900/20 hover:bg-green-200 transition-colors duration-300 shadow-[8px_8px_0px_hsl(var(--foreground))] hover:shadow-[10px_10px_0px_hsl(var(--primary))] hover:-translate-x-1 hover:-translate-y-1">
+            <CardHeader className="p-8">
+              <div className="mb-4 text-green-600"><PenTool className="w-10 h-10" /></div>
+              <CardTitle className="text-3xl font-headline font-bold flex items-center justify-between">
+                Pashto
+                <ArrowRight className="w-8 h-8 opacity-0 group-hover:opacity-100 transition-opacity" />
+              </CardTitle>
+              <CardDescription className="text-lg text-foreground/80 pt-2">
+                The Afghan spirit captured in a complete digital script. سلام!
               </CardDescription>
             </CardHeader>
           </Card>
