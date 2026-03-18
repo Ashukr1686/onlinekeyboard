@@ -10,7 +10,7 @@ export const SPANISH_KEY_LAYOUT = [
 
 export const THAI_KEY_LAYOUT = [
     ['ๅ', '/', '-', {char: 'ภ', reading: 'p'}, {char: 'ถ', reading: 'th'}, {char: 'ุ', reading: 'u'}, {char: 'ึ', reading: 'ue'}, {char: 'ค', reading: 'kh'}, {char: 'ต', reading: 't'}, {char: 'จ', reading: 'ch'}, {char: 'ข', reading: 'kh'}, {char: 'ช', reading: 'ch'}],
-    ['ๆ', 'ไ', 'ำ', {char: 'พ', reading: 'ph'}, {char: 'ะ', reading: 'a'}, {char: 'ั', reading: 'a'}, {char: 'ี', reading: 'i'}, {char: 'ร', reading: 'r'}, {char: 'น', reading: 'n'}, {char: 'ย', reading: 'y'}, {char: 'บ', reading: 'b'}, {char: 'ล', reading: 'l'}],
+    ['ๆ', 'ไ', 'ำ', {char: 'พ', reading: 'ph'}, {char: 'ะ', reading: 'a'}, {char: 'ั', reading: 'a'}, {char: 'ี', reading: 'i'}, {char: 'ร', reading: 'r'}, {char: 'น', reading: 'n'}, {char: 'ย', reading: 'y'}, {char: 'บ', reading: 'b'}, {char: 'l', reading: 'l'}],
     [{char: 'ฟ', reading: 'f'}, {char: 'ห', reading: 'h'}, {char: 'ก', reading: 'k'}, {char: 'ด', reading: 'd'}, {char: 'เ', reading: 'e'}, '้', '่', 'า', {char: 'ส', reading: 's'}, {char: 'ว', reading: 'w'}, {char: 'ง', reading: 'ng'}],
     [{char: 'ผ', reading: 'ph'}, {char: 'ป', reading: 'p'}, {char: 'แ', reading: 'ae'}, {char: 'อ', reading: 'o'}, {char: 'ิ', reading: 'i'}, {char: 'ื', reading: 'ue'}, {char: 'ท', reading: 't'}, {char: 'ม', reading: 'm'}, 'ใ', 'ฝ'],
     [' '],
@@ -21,5 +21,13 @@ export const DIACRITICS_KEY_LAYOUT = [
   ['â', 'ê', 'î', 'ô', 'û', 'ã', 'ñ', 'õ', 'ä', 'ë', 'ï', 'ö', 'ü', 'ÿ'],
   ['ç', 'š', 'ž', 'ć', 'ś', 'ń', 'ł', 'ą', 'ę', 'ø', 'æ', 'œ'],
   ['´', '`', '^', '¨', '~', 'ˇ', '˘', '˙', '˚', '˛', '¸', '˝'],
+  [' '],
+];
+
+export const IPA_KEY_LAYOUT = [
+  ['ɪ', 'i', 'ɛ', 'e', 'æ', 'a', 'ə', 'ʌ', 'ʊ', 'u', 'ɔ', 'o', 'ɑ', 'ɒ'],
+  ['p', 'b', 't', 'd', 'k', 'g', 'f', 'v', 'θ', 'ð', 's', 'z', 'ʃ', 'ʒ'],
+  ['m', 'n', 'ŋ', 'l', 'r', 'j', 'w', 'tʃ', 'dʒ', 'h', 'ʔ', 'ɥ', 'ʟ'],
+  ['ː', 'ˑ', 'ˈ', 'ˌ', '̆', '̌', '̂', '̃', '̥', '̬', '̪', '̺', '̻', '̼'],
   [' '],
 ];

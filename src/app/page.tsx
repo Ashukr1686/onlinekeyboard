@@ -2,10 +2,10 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Card, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
-import { ArrowRight, Keyboard, Languages, Sparkles } from 'lucide-react';
+import { ArrowRight, Keyboard, Languages, Sparkles, Mic2 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  description: 'Easy-to-use online virtual keyboards for Spanish, Thai, and universal Diacritics. Practice your typing with our neobrutalist-designed keyboards. No installation required.',
+  description: 'Easy-to-use online virtual keyboards for Spanish, Thai, IPA, and universal Diacritics. Practice your typing with our neobrutalist-designed keyboards. No installation required.',
 };
 
 export default function Home() {
@@ -18,7 +18,7 @@ export default function Home() {
         </h1>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-6xl">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 w-full max-w-7xl">
         <Link href="/spanish" className="group">
           <Card className="h-full border-4 border-foreground bg-accent/20 hover:bg-accent/40 transition-colors duration-300 shadow-[8px_8px_0px_hsl(var(--foreground))] hover:shadow-[10px_10px_0px_hsl(var(--primary))] hover:-translate-x-1 hover:-translate-y-1">
             <CardHeader className="p-8">
@@ -44,6 +44,21 @@ export default function Home() {
               </CardTitle>
               <CardDescription className="text-lg text-foreground/80 pt-2">
                 Practice your Thai typing with the standard Kedmanee layout. สวัสดี!
+              </CardDescription>
+            </CardHeader>
+          </Card>
+        </Link>
+
+        <Link href="/ipa" className="group">
+          <Card className="h-full border-4 border-foreground bg-accent/10 hover:bg-accent/20 transition-colors duration-300 shadow-[8px_8px_0px_hsl(var(--foreground))] hover:shadow-[10px_10px_0px_hsl(var(--primary))] hover:-translate-x-1 hover:-translate-y-1">
+            <CardHeader className="p-8">
+              <div className="mb-4 text-primary/80"><Mic2 className="w-10 h-10" /></div>
+              <CardTitle className="text-3xl font-headline font-bold flex items-center justify-between">
+                IPA
+                <ArrowRight className="w-8 h-8 opacity-0 group-hover:opacity-100 transition-opacity" />
+              </CardTitle>
+              <CardDescription className="text-lg text-foreground/80 pt-2">
+                International Phonetic Alphabet for precise linguistic transcription.
               </CardDescription>
             </CardHeader>
           </Card>
