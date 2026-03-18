@@ -1,10 +1,11 @@
+
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Card, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Keyboard, Languages, Sparkles } from 'lucide-react';
 
 export const metadata: Metadata = {
-  description: 'Easy-to-use online virtual keyboards for Spanish and Thai languages. Practice your typing with our neobrutalist-designed keyboards. No installation required.',
+  description: 'Easy-to-use online virtual keyboards for Spanish, Thai, and universal Diacritics. Practice your typing with our neobrutalist-designed keyboards. No installation required.',
 };
 
 export default function Home() {
@@ -17,12 +18,13 @@ export default function Home() {
         </h1>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-4xl">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-6xl">
         <Link href="/spanish" className="group">
           <Card className="h-full border-4 border-foreground bg-accent/20 hover:bg-accent/40 transition-colors duration-300 shadow-[8px_8px_0px_hsl(var(--foreground))] hover:shadow-[10px_10px_0px_hsl(var(--primary))] hover:-translate-x-1 hover:-translate-y-1">
             <CardHeader className="p-8">
-              <CardTitle className="text-4xl font-headline font-bold flex items-center justify-between">
-                Spanish Keyboard
+              <div className="mb-4 text-accent"><Sparkles className="w-10 h-10" /></div>
+              <CardTitle className="text-3xl font-headline font-bold flex items-center justify-between">
+                Spanish
                 <ArrowRight className="w-8 h-8 opacity-0 group-hover:opacity-100 transition-opacity" />
               </CardTitle>
               <CardDescription className="text-lg text-foreground/80 pt-2">
@@ -31,15 +33,32 @@ export default function Home() {
             </CardHeader>
           </Card>
         </Link>
+        
         <Link href="/thai" className="group">
           <Card className="h-full border-4 border-foreground bg-primary/20 hover:bg-primary/40 transition-colors duration-300 shadow-[8px_8px_0px_hsl(var(--foreground))] hover:shadow-[10px_10px_0px_hsl(var(--accent))] hover:-translate-x-1 hover:-translate-y-1">
             <CardHeader className="p-8">
-              <CardTitle className="text-4xl font-headline font-bold flex items-center justify-between">
-                Thai Keyboard
+              <div className="mb-4 text-primary"><Keyboard className="w-10 h-10" /></div>
+              <CardTitle className="text-3xl font-headline font-bold flex items-center justify-between">
+                Thai
                 <ArrowRight className="w-8 h-8 opacity-0 group-hover:opacity-100 transition-opacity" />
               </CardTitle>
               <CardDescription className="text-lg text-foreground/80 pt-2">
-                Practice your Thai typing with the Kedmanee layout. สวัสดี!
+                Practice your Thai typing with the standard Kedmanee layout. สวัสดี!
+              </CardDescription>
+            </CardHeader>
+          </Card>
+        </Link>
+
+        <Link href="/diacritics" className="group">
+          <Card className="h-full border-4 border-foreground bg-foreground/5 hover:bg-foreground/10 transition-colors duration-300 shadow-[8px_8px_0px_hsl(var(--foreground))] hover:shadow-[10px_10px_0px_hsl(var(--primary))] hover:-translate-x-1 hover:-translate-y-1">
+            <CardHeader className="p-8">
+              <div className="mb-4 text-foreground/70"><Languages className="w-10 h-10" /></div>
+              <CardTitle className="text-3xl font-headline font-bold flex items-center justify-between">
+                Diacritics
+                <ArrowRight className="w-8 h-8 opacity-0 group-hover:opacity-100 transition-opacity" />
+              </CardTitle>
+              <CardDescription className="text-lg text-foreground/80 pt-2">
+                Universal accented characters for European and Slavic languages.
               </CardDescription>
             </CardHeader>
           </Card>

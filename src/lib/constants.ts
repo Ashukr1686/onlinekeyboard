@@ -15,3 +15,11 @@ export const THAI_KEY_LAYOUT = [
     [{char: 'ผ', reading: 'ph'}, {char: 'ป', reading: 'p'}, {char: 'แ', reading: 'ae'}, {char: 'อ', reading: 'o'}, {char: 'ิ', reading: 'i'}, {char: 'ื', reading: 'ue'}, {char: 'ท', reading: 't'}, {char: 'ม', reading: 'm'}, 'ใ', 'ฝ'],
     [' '],
 ];
+
+export const DIACRITICS_KEY_LAYOUT = [
+  ['à', 'è', 'ì', 'ò', 'ù', 'á', 'é', 'í', 'ó', 'ú', 'ý'],
+  ['â', 'ê', 'î', 'ô', 'û', 'ã', 'ñ', 'õ', 'ä', 'ë', 'ï', 'ö', 'ü', 'ÿ'],
+  ['ç', 'š', 'ž', 'ć', 'ś', 'ń', 'ł', 'ą', 'ę', 'ø', 'æ', 'œ'],
+  ['´', '`', '^', '¨', '~', 'ˇ', '˘', '˙', '˚', '˛', '¸', '˝'],
+  [' '],
+];
